@@ -17,3 +17,5 @@ df["text"] = df["text"].str.strip().str.lower()
 
 print("Cleaned Data:")
 print(df)
+
+# pip install pandas
