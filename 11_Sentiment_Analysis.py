@@ -21,4 +21,4 @@ for post in posts:
     print("Sentiment:", label)
     print()
 
-# pip install textblob
+#python -m pip install textblob

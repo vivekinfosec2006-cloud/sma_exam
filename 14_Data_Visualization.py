@@ -21,4 +21,4 @@ plt.title("Number of Records by Platform")
 plt.tight_layout()
 plt.show()
 
-# pip install pandas matplotlib seaborn
+# pippython -m install pandas matplotlib seaborn

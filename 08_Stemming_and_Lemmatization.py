@@ -20,4 +20,4 @@ print("Original:", tokens)
 print("Stemming:", stems)
 print("Lemmatization:", lemmas)
 
-# pip install nltk
+#python -m pip install nltk

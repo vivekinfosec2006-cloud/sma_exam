@@ -22,4 +22,4 @@ for post in posts:
     print("Sentiment:", label)
     print()
 
-# pip install nltk
+#python -m pip install nltk

@@ -19,4 +19,4 @@ filtered = [
 print("Tokens:", tokens)
 print("After stop word removal:", filtered)
 
-# pip install nltk
+#python -m pip install nltk

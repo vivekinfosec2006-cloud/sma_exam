@@ -17,4 +17,4 @@ for h1 in h1_tags:
 meta_tags = soup.find_all("meta")
 print("Meta Tags Count:", len(meta_tags))
 
-# pip install requests beautifulsoup4
+#python -m pip install requests beautifulsoup4

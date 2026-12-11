@@ -35,4 +35,4 @@ new_vec = vectorizer.transform(new_text)
 
 print("Prediction:", model.predict(new_vec)[0])
 
-# pip install scikit-learn
+#python -m pip install scikit-learn

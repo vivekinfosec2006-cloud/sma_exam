@@ -14,4 +14,4 @@ print(vectorizer.get_feature_names_out())
 print("TF-IDF matrix:")
 print(matrix.toarray())
 
-# pip install scikit-learn
+#python -m pip install scikit-learn
